@@ -1,0 +1,233 @@
+ 
+ Fri Aug 29 2025 10:40:11 GMT+0530 (India Standard Time) - "/api/users/signin%20" - {"email":"john@example.com","password":"Password123"} 
+ Fri Aug 29 2025 10:40:14 GMT+0530 (India Standard Time) - "/api/users/signin%20" - {"email":"john@example.com","password":"Password123"}{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"John Doe\",\"email\":\"john@example.com\",\"password\":\"Password123\",\"type\":\"admin\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"John Doe\",\"email\":\"john@example.com\",\"password\":\"Password123\",\"type\":\"admin\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"John Doe\",\"email\":\"john@example.com\",\"password\":\"Password123\",\"type\":\"admin\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"John Doe\",\"email\":\"john@example.com\",\"password\":\"Password123\",\"type\":\"admin\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"John Doe\",\"email\":\"john@example.com\",\"password\":\"Password123\",\"type\":\"admin\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"John Doe\",\"email\":\"john@example.com\",\"password\":\"Password123\",\"type\":\"admin\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"John Doe\",\"email\":\"john@example.com\",\"password\":\"Password123\",\"type\":\"admin\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"Alice\",\"email\":\"alice@example.com\",\"password\":\"pasword123\",\"type\":\"emp\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"Tanmay\",\"email\":\"Tanmay@example.com\",\"password\":\"pasword369\",\"type\":\"client\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"Tanmay\",\"email\":\"Tanmay@example.com\",\"password\":\"pasword369\",\"type\":\"client\"}"}
+{"level":"info","message":"\"/api/users/signin%20\" - {\"email\":\"Tanmay@example.com\",\"password\":\"pasword369\"}"}
+{"level":"info","message":"\"/api/pro\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/\" - undefined"}
+{"level":"info","message":"\"/favicon.ico\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/\" - undefined"}
+{"level":"info","message":"\"/\" - undefined"}
+{"level":"info","message":"\"/.well-known/appspecific/com.chrome.devtools.json\" - undefined"}
+{"level":"info","message":"\"/\" - undefined"}
+{"level":"info","message":"\"/.well-known/appspecific/com.chrome.devtools.json\" - undefined"}
+{"level":"info","message":"\"/api/signup\" - undefined"}
+{"level":"info","message":"\"/.well-known/appspecific/com.chrome.devtools.json\" - undefined"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"john@example.com\",\"password\":\"Password123\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"john@example.com\",\"password\":\"Password123\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"john@example.com\",\"password\":\"Password123\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"id\":\"jack Doe\",\"name\":\"jack@example.com\",\"email\":\"Passwod123\",\"password\":\"admn\",\"type\":null}"}
+{"level":"info","message":"\"/api/user\" - undefined"}
+{"level":"info","message":"\"/api/users/signin%20\" - {\"email\":\"Passwod123\",\"password\":\"admn\"}"}
+{"level":"info","message":"\"/api/users/signin%20\" - {\"email\":\"Passwod123\",\"password\":\"admn\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"aadit\",\"email\":\"aadit@example.com\",\"password\":\"qwerty\",\"type\":\"client\"}"}
+{"level":"info","message":"\"/api/users/signin%20\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/users/signin%20\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/users/signin%20\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/users/signin%20\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/\" - undefined"}
+{"level":"info","message":"\"/favicon.ico\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/.well-known/appspecific/com.chrome.devtools.json\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/.well-known/appspecific/com.chrome.devtools.json\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/.well-known/appspecific/com.chrome.devtools.json\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/cart\" - {\"userID\":\"1234\",\"productID\":\"Ab235q\",\"quantity\":\"2\"}"}
+{"level":"info","message":"\"/api/cart\" - {\"userID\":\"1234\",\"productID\":\"Ab235q\",\"quantity\":\"2\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\",\"type\":\"client\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/cart\" - {\"userID\":\"1234\",\"productID\":\"Ab235q\",\"quantity\":\"2\"}"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=2\" - {\"userID\":\"1234\",\"productID\":\"Ab235q\",\"quantity\":\"2\"}"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=2\" - {\"userID\":\"1234\",\"productID\":\"Ab235q\",\"quantity\":\"2\"}"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=2\" - {\"userID\":\"1234\",\"productID\":\"Ab235q\",\"quantity\":\"2\"}"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=2\" - {\"userID\":\"1234\",\"productID\":\"Ab235q\",\"quantity\":\"2\"}"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/\" - undefined"}
+{"level":"info","message":"\"/favicon.ico\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/.well-known/appspecific/com.chrome.devtools.json\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/.well-known/appspecific/com.chrome.devtools.json\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/favicon.ico\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products/rate\" - undefined"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/products/rate\" - undefined"}
+{"level":"info","message":"\"/api/products/rate\" - undefined"}
+{"level":"info","message":"\"/api/products/rate\" - undefined"}
+{"level":"info","message":"\"/api/products/rate\" - undefined"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"a5cdf\",\"productID\":\"1\",\"rating\":\"4\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"a5cdf\",\"productID\":\"1\",\"rating\":\"4\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"a5cdf\",\"productID\":\"1\",\"rating\":\"4\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"a5cdf\",\"productID\":\"1\",\"rating\":\"4\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"a5cdf\",\"productID\":\"1\",\"rating\":\"4\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"a5cdf\",\"productID\":\"1\",\"rating\":\"4\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"a5cdf\",\"productID\":\"1\",\"rating\":\"4\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"a5cdf\",\"productID\":1,\"rating\":\"4\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"64f8c80fa34e92a7cddbf89d\",\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/products/1\" - undefined"}
+{"level":"info","message":"\"/api/products/1\" - undefined"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=1\" - undefined"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=1\" - undefined"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=1\" - undefined"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=1\" - undefined"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=1\" - undefined"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=1\" - undefined"}
+{"level":"info","message":"\"/api/cart?productID=1&quantity=1\" - undefined"}
+{"level":"info","message":"\"/api/cart\" - undefined"}
+{"level":"info","message":"\"/api/cart\" - undefined"}
+{"level":"info","message":"\"/api/cart\" - undefined"}
+{"level":"info","message":"\"/api/cart\" - undefined"}
+{"level":"info","message":"\"/api/cart\" - {\"productID\":\"68bffcb50e75f74699d06208\",\"quantity\":\"1\"}"}
+{"level":"info","message":"\"/api/cart\" - {\"productID\":\"68bffcb50e75f74699d06208\",\"quantity\":\"1\"}"}
+{"level":"info","message":"\"/api/cart\" - {\"productID\":\"68bffcb50e75f74699d06208\",\"quantity\":\"1\"}"}
+{"level":"info","message":"\"/api/cart\" - {\"productID\":\"68bffcb50e75f74699d06208\",\"quantity\":\"1\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/products/averegePrice\" - undefined"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products/averegePrice\" - undefined"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/products/filter?categories=[%27Category2,%20Category3%27]&minPrice=50000\" - undefined"}
+{"level":"info","message":"\"/api/products/filter?categories=[%27Category2,%20Category3%27]&minPrice=50000\" - undefined"}
+{"level":"info","message":"\"/api/products/filter?categories=[%27Category2,%20Category3%27]&minPrice=50000\" - undefined"}
+{"level":"info","message":"\"/api/products/filter?categories=[%27Category2,%20Category3%27]&minPrice=50000\" - undefined"}
+{"level":"info","message":"\"/api/products/filter?categories=[%27Category2,%20Category3%27]&minPrice=50000\" - undefined"}
+{"level":"info","message":"\"/api/products/filter?category=[%27Category2,%20Category3%27]&minPrice=50000\" - undefined"}
+{"level":"info","message":"\"/api/products/filter?minPrice=50000\" - undefined"}
+{"level":"info","message":"\"/api/products/filter?minPrice=50000\" - undefined"}
+{"level":"info","message":"\"/api/products/filter?averagePrice\" - undefined"}
+{"level":"info","message":"\"/api/products/filter?minPrice=50000\" - undefined"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/cart\" - {\"productID\":\"68bffcb50e75f74699d06208\",\"quantity\":\"1\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\",\"type\":\"client\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"aadit@example.com\",\"password\":\"qwerty\"}"}
+{"level":"info","message":"\"/api/orders\" - undefined"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"bhavay\",\"email\":\"bhavay@example.com\",\"password\":\"qwertyy\",\"type\":\"client\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"bhavay\",\"email\":\"bhavay@example.com\",\"password\":\"qwertyy\",\"type\":\"client\"}"}
+{"level":"info","message":"\"/api/users/signup\" - {\"name\":\"bhavay\",\"email\":\"bhavay@example.com\",\"password\":\"qwertyy\",\"type\":\"client\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"qwertyy\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"qwertyy\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"qwertyy\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"qwertyy\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"qwertyy\"}"}
+{"level":"info","message":"\"/api/users/resetPassword\" - {\"newPassword\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"qwertyy\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"64f8c80fa34e92a7cddbf89d\",\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"64f8c80fa34e92a7cddbf89d\",\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"64f8c80fa34e92a7cddbf89d\",\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"64f8c80fa34e92a7cddbf89d\",\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"64f8c80fa34e92a7cddbf89d\",\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"64f8c80fa34e92a7cddbf89d\",\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"64f8c80fa34e92a7cddbf89d\",\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"productID\":\"1\",\"rating\":4}"}
+{"level":"info","message":"\"/api/products/rate\" - {\"userID\":\"64f8c80fa34e92a7cddbf89d\",\"productID\":\"64f8c85da34e92a7cddbf8a0\",\"rating\":4}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/products\" - undefined"}
+{"level":"info","message":"\"/api/products\" - {\"_id\":\"64f8c80fa34e92a7cddbf89d\",\"name\":\"Product 10\",\"desc\":\"Description for Product 10\",\"price\":\"10000\",\"category\":\"Cateogory2\",\"stock\":20,\"rating\":4}"}
+{"level":"info","message":"\"/api/products\" - {\"_id\":\"64f8c80fa34e92a7cddbf89d\",\"name\":\"Product 10\",\"desc\":\"Description for Product 10\",\"price\":\"10000\",\"category\":\"Cateogory2\",\"stock\":20,\"rating\":4}"}
+{"level":"info","message":"\"/api/products/add\" - {\"_id\":\"64f8c80fa34e92a7cddbf89d\",\"name\":\"Product 10\",\"desc\":\"Description for Product 10\",\"price\":\"10000\",\"category\":\"Cateogory2\",\"stock\":20,\"rating\":4}"}
+{"level":"info","message":"\"/api/products/add\" - {\"_id\":\"64f8c80fa34e92a7cddbf89d\",\"name\":\"Product 10\",\"desc\":\"Description for Product 10\",\"price\":\"10000\",\"category\":\"Cateogory2\",\"stock\":20,\"rating\":4}"}
+{"level":"info","message":"\"/api/products\" - {\"_id\":\"64f8c80fa34e92a7cddbf89d\",\"name\":\"Product 10\",\"desc\":\"Description for Product 10\",\"price\":\"10000\",\"category\":\"Cateogory2\",\"stock\":20,\"rating\":4}"}
+{"level":"info","message":"\"/api/products\" - {\"_id\":\"64f8c80fa34e92a7cddbf89d\",\"name\":\"Product 10\",\"desc\":\"Description for Product 10\",\"price\":\"10000\",\"category\":\"Cateogory2\",\"stock\":20,\"rating\":4}"}
+{"level":"info","message":"\"/api/products\" - {\"_id\":\"64f8c80fa34e92a7cddbf89d\",\"name\":\"Product 10\",\"desc\":\"Description for Product 10\",\"price\":\"10000\",\"imageUrl\":\"https://m.media-amazon.com/images/I/31PBdo581fL._SX317_BO1,204,203,200_.jpg\",\"category\":\"Cateogory2\",\"stock\":20,\"rating\":4}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/products\" - {\"_id\":\"64f8c80fa34e92a7cddbf89d\",\"name\":\"Product 10\",\"desc\":\"Description for Product 10\",\"price\":\"10000\",\"imageUrl\":\"https://m.media-amazon.com/images/I/31PBdo581fL._SX317_BO1,204,203,200_.jpg\",\"category\":\"Cateogory2\",\"stock\":20,\"rating\":4}"}
+{"level":"info","message":"\"/api/products\" - {\"name\":\"Amazon Kinddle\",\"desc\":\"E book reader for amazon\",\"price\":10000,\"category\":\"68c91a22e3379c8fa9dc06a5\"}"}
+{"level":"info","message":"\"/api/products\" - {\"name\":\"Amazon Kinddle\",\"desc\":\"E book reader for amazon\",\"price\":10000,\"category\":\"68c91a22e3379c8fa9dc06a5\"}"}
+{"level":"info","message":"\"/api/products\" - {\"name\":\"Amazon Kinddle\",\"desc\":\"E book reader for amazon\",\"price\":10000,\"category\":\"68c91a22e3379c8fa9dc06a5\"}"}
+{"level":"info","message":"\"/api/products\" - {\"name\":\"Amazon Kinddle\",\"desc\":\"E book reader for amazon\",\"price\":10000,\"category\":\"68c91a22e3379c8fa9dc06a5\"}"}
+{"level":"info","message":"\"/api/products\" - {\"name\":\"Amazon Kinddle\",\"desc\":\"E book reader for amazon\",\"price\":10000,\"category\":\"68c91a22e3379c8fa9dc06a5\"}"}
+{"level":"info","message":"\"/api/products\" - {\"name\":\"Amazon Kinddle\",\"desc\":\"E book reader for amazon\",\"price\":10000,\"category\":\"68c91a22e3379c8fa9dc06a5\"}"}
+{"level":"info","message":"\"/api/users/signin\" - {\"email\":\"bhavay@example.com\",\"password\":\"Aggarwal\"}"}
+{"level":"info","message":"\"/api/likes\" - {\"type\":\"Product\",\"id\":\"68c940c52f65dd44312a0756\"}"}
+{"level":"info","message":"\"/api/likes\" - {\"type\":\"Product\",\"id\":\"68c940c52f65dd44312a0756\"}"}
+{"level":"info","message":"\"/api/likes\" - {\"type\":\"Product\",\"id\":\"68c940c52f65dd44312a0756\"}"}
+{"level":"info","message":"\"/api/likes\" - {\"type\":\"Product\",\"id\":\"68c940c52f65dd44312a0756\"}"}
